@@ -5,9 +5,9 @@ const config: CapacitorConfig = {
   appId: 'com.mobarak.agnesstudio',
   appName: 'Agnes Studio',
   webDir: 'dist',
-  bundledWebRuntime: false,
-  android: {
-    allowMixedContent: false
+  server: {
+    url: 'https://video.lichuanyang.top/studio',
+    cleartext: false
   }
 };
 
